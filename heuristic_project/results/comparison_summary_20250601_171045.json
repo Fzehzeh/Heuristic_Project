@@ -1,0 +1,10 @@
+{
+  "total_experiments": 12,
+  "unique_graphs": 2,
+  "unique_configs": 3,
+  "overall_success_rate": 1.0,
+  "avg_colors_used": 27.666666666666668,
+  "avg_runtime": 0.6568950812021891,
+  "best_config": "Advanced_GA",
+  "hardest_graph": "data/graphs/gc_70_9"
+}

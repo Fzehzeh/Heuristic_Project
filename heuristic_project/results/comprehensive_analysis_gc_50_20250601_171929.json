@@ -1,0 +1,88 @@
+{
+  "basic_experiment": {
+    "best_solution": [
+      6,
+      15,
+      4,
+      11,
+      9,
+      6,
+      4,
+      10,
+      4,
+      8,
+      21,
+      10,
+      19,
+      7,
+      9,
+      18,
+      12,
+      2,
+      15,
+      7,
+      11,
+      3,
+      0,
+      5,
+      10,
+      7,
+      12,
+      16,
+      17,
+      19,
+      14,
+      21,
+      20,
+      1,
+      0,
+      18,
+      2,
+      1,
+      20,
+      16,
+      14,
+      8,
+      17,
+      6,
+      22,
+      3,
+      13,
+      9,
+      5,
+      1
+    ],
+    "best_fitness": 977,
+    "colors_used": 23,
+    "is_valid_coloring": true,
+    "conflicts": 0,
+    "generations_run": 1,
+    "total_time": 0.13552451133728027,
+    "avg_generation_time": 0.06185507774353027,
+    "fitness_history": [
+      977,
+      977
+    ],
+    "avg_fitness_history": [
+      270.15999999999997,
+      299.2660000000001
+    ],
+    "diversity_history": [
+      0.9459111111111111,
+      0.933531313131313
+    ],
+    "colors_history": [
+      23,
+      23
+    ]
+  },
+  "parameter_tuning": {
+    "best_params": {
+      "population_size": 100,
+      "mutation_rate": 0.05,
+      "crossover_rate": 0.7,
+      "selection_type": "tournament",
+      "mutation_type": "random"
+    },
+    "best_score": 77.0,
+    "results_df": 

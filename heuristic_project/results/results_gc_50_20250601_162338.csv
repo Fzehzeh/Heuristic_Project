@@ -1,0 +1,2 @@
+timestamp,graph_name,vertices,edges,density,colors_used,is_valid,conflicts,runtime,generations,population_size,crossover_rate,mutation_rate,selection_type,crossover_type,mutation_type
+2025-06-01T16:23:48.914066,gc_50,50,1103,0.9004081632653061,23,True,0,0.026719093322753906,1,50,0.8,0.1,tournament,uniform,random

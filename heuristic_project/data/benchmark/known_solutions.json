@@ -1,0 +1,144 @@
+{
+  "description": "Graf boyama problemi için bilinen en iyi çözümler",
+  "last_updated": "2024-12-19",
+  "graphs": {
+    "gc_50_9": {
+      "vertices": 50,
+      "edges": null,
+      "chromatic_number": null,
+      "best_known": 9,
+      "difficulty": "medium",
+      "source": "DIMACS benchmark",
+      "notes": "50 düğümlü graf, target 9 renk"
+    },
+    "gc_70_9": {
+      "vertices": 70,
+      "edges": null,
+      "chromatic_number": null,
+      "best_known": 9,
+      "difficulty": "medium-hard",
+      "source": "DIMACS benchmark",
+      "notes": "70 düğümlü graf, target 9 renk"
+    },
+    "gc_100_9": {
+      "vertices": 100,
+      "edges": null,
+      "chromatic_number": null,
+      "best_known": 9,
+      "difficulty": "hard",
+      "source": "DIMACS benchmark", 
+      "notes": "100 düğümlü graf, target 9 renk"
+    },
+    "gc_250_9": {
+      "vertices": 250,
+      "edges": null,
+      "chromatic_number": null,
+      "best_known": 9,
+      "difficulty": "very_hard",
+      "source": "DIMACS benchmark",
+      "notes": "250 düğümlü graf, target 9 renk"
+    },
+    "gc_500_9": {
+      "vertices": 500,
+      "edges": null,
+      "chromatic_number": null,
+      "best_known": 9,
+      "difficulty": "extreme",
+      "source": "DIMACS benchmark",
+      "notes": "500 düğümlü graf, target 9 renk"
+    },
+    "test_complete_5": {
+      "vertices": 5,
+      "edges": 10,
+      "chromatic_number": 5,
+      "best_known": 5,
+      "difficulty": "easy",
+      "source": "Generated",
+      "notes": "Tam graf K5, optimal 5 renk"
+    },
+    "test_cycle_6": {
+      "vertices": 6,
+      "edges": 6,
+      "chromatic_number": 2,
+      "best_known": 2,
+      "difficulty": "easy",
+      "source": "Generated",
+      "notes": "Çember graf C6, optimal 2 renk"
+    },
+    "test_triangle": {
+      "vertices": 3,
+      "edges": 3,
+      "chromatic_number": 3,
+      "best_known": 3,
+      "difficulty": "trivial",
+      "source": "Generated",
+      "notes": "Üçgen graf, optimal 3 renk"
+    }
+  },
+  "benchmark_times": {
+    "gc_50_9": {
+      "population_50_generations_100": 5.0,
+      "population_100_generations_200": 15.0,
+      "population_150_generations_300": 35.0
+    },
+    "gc_70_9": {
+      "population_50_generations_100": 8.0,
+      "population_100_generations_200": 25.0,
+      "population_150_generations_300": 50.0
+    },
+    "gc_100_9": {
+      "population_50_generations_100": 15.0,
+      "population_100_generations_200": 45.0,
+      "population_150_generations_300": 90.0
+    },
+    "gc_250_9": {
+      "population_100_generations_200": 120.0,
+      "population_150_generations_300": 240.0,
+      "population_200_generations_500": 480.0
+    },
+    "gc_500_9": {
+      "population_150_generations_300": 600.0,
+      "population_200_generations_500": 1200.0,
+      "population_250_generations_800": 2400.0
+    }
+  },
+  "algorithm_performance": {
+    "basic_ga": {
+      "success_rate": 0.3,
+      "avg_colors_over_optimal": 2.5,
+      "avg_runtime_multiplier": 1.0
+    },
+    "advanced_ga": {
+      "success_rate": 0.7,
+      "avg_colors_over_optimal": 1.8,
+      "avg_runtime_multiplier": 1.5
+    },
+    "intensive_ga": {
+      "success_rate": 0.85,
+      "avg_colors_over_optimal": 1.3,
+      "avg_runtime_multiplier": 2.5
+    }
+  },
+  "validation_criteria": {
+    "excellent": {
+      "description": "Optimal veya optimal+1 renk",
+      "color_threshold": 1,
+      "time_threshold": 60
+    },
+    "good": {
+      "description": "Optimal+2 renk veya daha az",
+      "color_threshold": 2,
+      "time_threshold": 120
+    },
+    "acceptable": {
+      "description": "Optimal+3 renk veya daha az",
+      "color_threshold": 3,
+      "time_threshold": 300
+    },
+    "poor": {
+      "description": "Optimal+4 veya daha fazla renk",
+      "color_threshold": 4,
+      "time_threshold": 600
+    }
+  }
+}

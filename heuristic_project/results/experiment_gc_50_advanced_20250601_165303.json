@@ -1,0 +1,86 @@
+{
+  "algorithm_config": {
+    "population_size": 100,
+    "max_generations": 500,
+    "crossover_rate": 0.9003,
+    "mutation_rate": 0.04992,
+    "elitism_rate": 0.15
+  },
+  "graph_info": {
+    "vertices": 50,
+    "edges": 1103
+  },
+  "results": {
+    "best_solution": [
+      15,
+      8,
+      10,
+      20,
+      6,
+      15,
+      10,
+      23,
+      10,
+      1,
+      21,
+      11,
+      6,
+      3,
+      9,
+      12,
+      14,
+      12,
+      11,
+      3,
+      6,
+      17,
+      16,
+      13,
+      23,
+      3,
+      14,
+      5,
+      13,
+      11,
+      7,
+      19,
+      22,
+      0,
+      5,
+      7,
+      2,
+      0,
+      18,
+      18,
+      19,
+      1,
+      8,
+      15,
+      2,
+      17,
+      4,
+      4,
+      9,
+      0
+    ],
+    "colors_used": 24,
+    "is_valid": true,
+    "conflicts": 0,
+    "best_fitness": 976
+  },
+  "statistics": {
+    "fitness_history": [
+      976,
+      976
+    ],
+    "colors_history": [
+      24,
+      24
+    ],
+    "diversity_history": [
+      0.9460888888888888,
+      0.9326343434343435
+    ]
+  },
+  "timestamp": "2025-06-01T16:53:03.704891"
+}

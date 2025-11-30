@@ -1,0 +1,13 @@
+graph_file,graph_vertices,graph_edges,graph_density,config_name,run,colors_used,is_valid,conflicts,fitness,generations,time,population_size,max_generations,crossover_rate,mutation_rate,elitism_rate,selection_type,crossover_type,mutation_type,adaptive_parameters
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Basic_GA,1,24,True,0,976,1,0.11564087867736816,50,300,0.8,0.1,0.1,tournament,uniform,random,False
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Basic_GA,2,23,True,0,977,1,0.16637229919433594,50,300,0.8,0.1,0.1,tournament,uniform,random,False
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Advanced_GA,1,24,True,0,976,1,0.3925492763519287,100,500,0.9,0.05,0.15,tournament,uniform,smart,True
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Advanced_GA,2,24,True,0,976,1,0.4220292568206787,100,500,0.9,0.05,0.15,tournament,uniform,smart,True
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Intensive_GA,1,23,True,0,977,1,1.1064929962158203,150,800,0.85,0.08,0.2,tournament,uniform,guided,True
+data/graphs/gc_50_9,50,1103,0.9004081632653061,Intensive_GA,2,24,True,0,976,1,1.627718448638916,150,800,0.85,0.08,0.2,tournament,uniform,guided,True
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Basic_GA,1,32,True,0,968,1,0.17062592506408691,50,300,0.8,0.1,0.1,tournament,uniform,random,False
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Basic_GA,2,33,True,0,967,1,0.18134284019470215,50,300,0.8,0.1,0.1,tournament,uniform,random,False
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Advanced_GA,1,31,True,0,969,1,0.48129844665527344,100,500,0.9,0.05,0.15,tournament,uniform,smart,True
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Advanced_GA,2,32,True,0,968,1,0.35094571113586426,100,500,0.9,0.05,0.15,tournament,uniform,smart,True
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Intensive_GA,1,31,True,0,969,1,1.426783800125122,150,800,0.85,0.08,0.2,tournament,uniform,guided,True
+data/graphs/gc_70_9,70,2158,0.8935817805383023,Intensive_GA,2,31,True,0,969,1,1.4409410953521729,150,800,0.85,0.08,0.2,tournament,uniform,guided,True
